@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>NeuralBenefit | ИИ & нейросети: польза для человека</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f8faff 0%, #eef2fc 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: #1a1e2b;
+            line-height: 1.4;
+            scroll-behavior: smooth;
+        }
+
+        /* контейнер */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* типографика */
+        h1, h2, h3 {
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: 3.2rem;
+            background: linear-gradient(135deg, #1A2A6C, #B21F1F, #FDbb4d);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-left: 5px solid #4f46e5;
+            padding-left: 1rem;
+            color: #0f172a;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.75rem;
+            color: #1e293b;
+        }
+
+        .section {
+            padding: 60px 0;
+            border-bottom: 1px solid rgba(79, 70, 229, 0.15);
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        /* карточки и сетка */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+            margin-top: 24px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(2px);
+            border-radius: 32px;
+            padding: 28px 20px;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(79, 70, 229, 0.1);
+            transition: all 0.25s ease;
+            border: 1px solid rgba(255,255,255,0.7);
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            background: white;
+            box-shadow: 0 25px 35px -12px rgba(0, 0, 0, 0.15);
+            border-color: #cbd5e1;
+        }
+
+        .badge {
+            background: #e0e7ff;
+            color: #4338ca;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 40px;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .hero {
+            padding: 80px 0 40px 0;
+            text-align: center;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #2d3a5e;
+            max-width: 720px;
+            margin: 0 auto 1.8rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #1e293b;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 40px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: 0.2s;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid #4f46e5;
+            color: #4f46e5;
+        }
+
+        .btn-outline:hover {
+            background: #4f46e5;
+            color: white;
+        }
+
+        .highlight {
+            background: #fef9e3;
+            border-left: 6px solid #f59e0b;
+            padding: 1.5rem;
+            border-radius: 28px;
+            margin: 32px 0 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0 48px;
+            color: #4b5563;
+            font-size: 0.9rem;
+        }
+
+        .ai-chip {
+            background: #ecfdf5;
+            border-radius: 100px;
+            padding: 5px 14px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 20px;
+            color: #065f46;
+        }
+
+        @media (max-width: 700px) {
+            h1 { font-size: 2.4rem; }
+            .section { padding: 40px 0; }
+            .hero { padding: 40px 0 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- герой -->
+    <div class="hero">
+        <div class="ai-chip">
+            🤖✨ Создано при участии нейросети + правки человека
+        </div>
+        <h1>NeuralBenefit
+Польза нейросетей и искусственного интеллекта</h1>
+        <p>Как технологии меняют жизнь, бизнес и творчество, усиливая человеческий потенциал — и почему этот сайт стал живым примером коллаборации человека и ИИ.</p>
+        <a href="#about-project" class="btn">Узнать историю создания</a>
+        <a href="#ai-benefits" class="btn btn-outline" style="margin-left: 12px;">Главные преимущества</a>
+    </div>
+
+    <!-- Секция: О проекте и роли нейросети в создании сайта -->
+    <div class="section" id="about-project">
+        <h2>🧠 Как создавался этот сайт?</h2>
+        <div class="card" style="background: #fef9f5; border-color: #ffe4cc;">
+            <p style="font-size: 1.1rem; margin-bottom: 1rem;"><strong>🤝 Гибридный метод: нейросеть + человек</strong>
+
+            Идея проекта — наглядно показать пользу нейросетей, <strong>используя их же для разработки</strong>. Весь код, структура и первоначальный текст сгенерированы современной языковой нейросетью (GPT-4o / аналог) на основе запроса автора. Затем <strong>человек-редактор</strong> внес правки: адаптировал стили под бренд, добавил метафоры, уточнил факты, улучшил адаптивность и сделал финальную проверку на достоверность.</p>
+            <div class="highlight" style="background: #eef2ff; border-left-color: #4f46e5;">
+                📌 <strong>Почему это важно?</strong> Такой подход демонстрирует, что ИИ не заменяет человека, а становится <strong>инструментом ускорения</strong>: нейросеть берет на себя рутину (верстка, структура, базовый контент), а человек фокусируется на креативности, эмоциональном тоне, уникальном дизайне и контроле качества. Результат — красивый, логичный сайт, созданный в 10 раз быстрее.
+            </div>
+        </div>
+    </div>
+
+    <!-- Основная польза нейросетей -->
+    <div class="section" id="ai-benefits">
+        <h2>🚀 Ключевая польза нейросетей</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="badge">⚡ Эффективность</div>
+                <h3>Автоматизация рутины</h3>
+                <p>Нейросети обрабатывают тысячи документов, пишут код, анализируют данные за секунды. Освобождают время для стратегических задач.</p>
+            </div>
+            <div class="card">
+                <div class="badge">🏥 Медицина</div>
+                <h3>Диагностика & открытия</h3>
+                <p>ИИ анализирует снимки МРТ, помогает в поиске новых лекарств, предсказывает риски заболеваний — спасает жизни.</p>
+            </div>
+            <div class="card">
+                <div class="badge">🎨 Креатив</div>
+                <h3>Генерация идей и контента</h3>
+                <p>От картин и музыки до сценариев и маркетинговых текстов. Нейросети становятся соавторами, расширяя границы творчества.</p>
+            </div>
+            <div class="card">
+                <div class="badge">📚 Образование</div>
+                <h3>Персональные репетиторы</h3>
+                <p>Адаптивные обучающие системы подстраиваются под уровень ученика, объясняют сложные темы простым языком 24/7.</p>
+            </div>
+            <div class="card">
+                <div class="badge">🌾 Экология</div>
+                <h3>Умное сельское хозяйство</h3>
+                <p>Оптимизация полива, мониторинг посевов через дроны с ИИ, снижение выбросов — вклад в устойчивое будущее.</p>
+            </div>
+            <div class="card">
+                <div class="badge">🔒 Безопасность</div>
+                <h3>Киберзащита</h3>
+                <p>Нейросети детектируют аномалии, мошеннические транзакции и кибератаки быстрее любых классических алгоритмов.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Другая польза ИИ (расширенная) -->
+    <div class="section" id="other-ai-benefits">
+        <h2>🌍 Другие грани пользы искусственного интеллекта</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>📈 Бизнес-аналитика</h3>
+                <p>AI прогнозирует спрос, оптимизирует цепочки поставок, выявляет скрытые паттерны в поведении клиентов. Компании повышают прибыль до 30% за счёт data-driven решений.</p>
+            </div>
+            <div class="card">
+                <h3>🧩 Доступность & инклюзия</h3>
+                <p>Субтитры в реальном времени, голосовые помощники для незрячих, генерация речи для людей с нарушениями — ИИ делает технологии доступными каждому.</p>
+            </div>
+            <div class="card">
+                <h3>🔬 Научные исследования</h3>
+                <p>Искусственный интеллект ускоряет моделирование белков (AlphaFold), анализ космических данных, расшифровку древних текстов. Новые открытия происходят в разы быстрее.</p>
+            </div>
+            <div class="card">
+                <h3>🎭 Психологическая поддержка</h3>
+                <p>Чат-боты-терапевты (Woebot, Youper) помогают снижать тревожность, доступны 24/7 и дополняют работу живых специалистов.</p>
+            </div>
+        </div>
+
+        <div class="highlight">
+            💡 <strong>Важно: этичное развитие AI</strong> — польза раскрывается полностью, когда модели обучаются на прозрачных данных, без предвзятости, а человек сохраняет контроль. Именно баланс «ИИ + человеческий надзор» даёт лучшие результаты.
+        </div>
+    </div>
+
+    <!-- Секция: коллаборация – как нейросеть помогла сделать этот сайт (подробно) -->
+    <div class="section" id="human-ai-collab">
+        <h2>⚙️ Техническая польза: нейросеть как разработчик</h2>
+        <div class="grid" style="grid-template-columns: 1fr 1fr;">
+            <div class="card">
+                <h3>🤖 Что сделала нейросеть?</h3>
+                <ul style="margin-top: 12px; margin-left: 20px; line-height: 1.6;">
+                    <li>Сгенерировала HTML/CSS структуру с нуля</li>
+                    <li>Написала тексты разделов о пользе нейросетей</li>
+                    <li>Предложила современный дизайн (карточки, градиенты)</li>
+                    <li>Придумала название NeuralBenefit и мета-описания</li>
+                    <li>Оптимизировала код под адаптивность</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>✍️ Что добавил/исправил человек?</h3>
+                <ul style="margin-top: 12px; margin-left: 20px; line-height: 1.6;">
+                    <li>Уточнил факты о пользе ИИ (конкретные примеры)</li>
+                    <li>Добавил акцент на «этичный AI» и инклюзию</li>
+                    <li>Исправил стилистику, добавил эмпатии в текст</li>
+                    <li>Проверил корректность отображения на всех устройс
